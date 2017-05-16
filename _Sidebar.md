@@ -1,10 +1,10 @@
 [[Home|Home]]
 
 Operation
-* Weight screen
+* [[Weight screen|Weight-screen]]
 * Remaining time screen
 * Rate screen
-* Choosing an alarm
+* Alarm menu
 * Editing an alarm
 * Settings menu
 * Editing temperature compensation
