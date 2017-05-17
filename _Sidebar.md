@@ -8,7 +8,8 @@ Operation
 * [[Editing an alarm|Editing-an-alarm]]
 * [[Settings menu|Settings-menu]]
 * [[Editing temperature compensation|Editing-temperature-compensation]]
-* [[Editing and setting calibration value|Editing-and-setting-calibration-value]]
+* [[Set the calibration value|Set-the-calibration-value]]
+* [[Edit the calibration value|Edit-the-calibration-value]]
 * [[Data|Data]]
 
 [[Partlist|Partlist]]
