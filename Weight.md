@@ -7,3 +7,5 @@ Left Button long press | Alarm menu
 Right button short press | Remaining time
 Right button long press | Tare
 Both button press | Settings menu
+
+The screen displays the selected alarm (highlighted when active), and when active the remaining time until the alarm value is reached (maximum value is 255 minutes and 59 seconds) in the top part of the display.
