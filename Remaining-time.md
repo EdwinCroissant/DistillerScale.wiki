@@ -4,6 +4,6 @@ Button | Function
 --- | ---
 Left button short press | Toggles alarm, alarm is highlighted when active
 Left Button long press | Alarm menu
-Right button short press | Rate screen
+Right button short press | Rate
 Right button long press | Tare
 Both button press | Settings menu
