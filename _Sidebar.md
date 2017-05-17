@@ -7,7 +7,7 @@ Operation
 * [[Alarm menu|Alarm-menu]]
 * [[Editing an alarm|Editing-an-alarm]]
 * [[Settings menu|Settings-menu]]
-* [[Editing temperature compensation|Editing-temperature-compensation]]
+* [[Edit and set the temperature compensation|Edit-and-set-the-temperature-compensation]]
 * [[Set the calibration value|Set-the-calibration-value]]
 * [[Edit the calibration value|Edit-the-calibration-value]]
 * [[Data|Data]]
