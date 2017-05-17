@@ -1,9 +1,9 @@
 [[Home|Home]]
 
 Operation
-* [[Weight screen|Weight-screen]]
-* Remaining time screen
-* Rate screen
+* [[Weight|Weight]]
+* [[Remaining time|Remaining time]]
+* [[Rate|Rate]]
 * Alarm menu
 * Editing an alarm
 * Settings menu
