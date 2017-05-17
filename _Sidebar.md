@@ -9,5 +9,6 @@ Operation
 * [[Settings menu|Settings-menu]]
 * [[Editing temperature compensation|Editing-temperature-compensation]]
 * [[Editing and setting calibration value|Editing-and-setting-calibration-value]]
+* [[Data|Data]]
 
 [[Partlist|Partlist]]
