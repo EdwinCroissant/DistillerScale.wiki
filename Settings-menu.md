@@ -11,4 +11,4 @@ Menu item | Action
 Show data | Show first date screen
 Save tare | Tare and save setting to eeprom
 Set temp. comp. | Edit and set the temperature compensation
-Calibrate | Edit the calibration value and set the scale to this value 
+Calibrate | Set the scale to the the calibration value 
