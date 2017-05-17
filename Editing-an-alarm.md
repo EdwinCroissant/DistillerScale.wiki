@@ -2,8 +2,7 @@
 
 Button | Function
 --- | ---
-Left button short press | xx
-Left Button long press | xx
-Right button short press | xx
-Right button long press | xx
-Both button press | xx
+Left button short press | Select next digit - Save - Cancel
+Left Button long press | Back to alarm menu
+Right button short press | Increase digit, save or cancel
+Right button long press | Repeat increase digit
